@@ -92,62 +92,69 @@ h1, h2, h3 { font-family: 'Manrope', sans-serif; }
 .yoga-detail-cta p { margin: 0; color: var(--muted); font-size: .9rem; }
 
 /* Hatha yoga detail page */
-.hatha-page { width: 100%; padding: 48px max(24px, calc((100% - 1120px) / 2)) 0; }
-.hatha-back { display: inline-block; margin: 0 0 34px; color: var(--green-dark); font-size: .88rem; font-weight: 700; }
-.hatha-intro { max-width: 1060px; margin: auto; display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(300px, .75fr); gap: 40px; align-items: start; }
+.hatha-page { width: 100%; padding: 30px max(32px, calc((100% - var(--content-width)) / 2)) 0; }
+.hatha-back { display: inline-block; margin: 0 0 30px; color: var(--green-dark); font-size: .9rem; font-weight: 600; }
+.hatha-back:hover { text-decoration: underline; text-underline-offset: 4px; }
+.hatha-intro { max-width: var(--content-width); margin: auto; padding: 56px; border-radius: 12px; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(280px, .75fr); gap: 48px; align-items: center; background: var(--cream); }
 .hatha-intro-copy { min-width: 0; }
-.hatha-intro-copy h1 { max-width: none; margin: 0 0 28px; font-size: 1.35rem; font-weight: 700; }
-.hatha-intro-copy > p:not(.eyebrow) { margin-bottom: 18px; color: #4e5b57; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; line-height: 1.35; letter-spacing: .02em; }
-.hatha-benefits { margin: 25px 0 0; padding: 0; list-style: none; color: #4e5b57; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; line-height: 1.4; }
-.hatha-benefits li { position: relative; margin-bottom: 4px; padding-left: 14px; }
-.hatha-benefits li::before { content: "-"; position: absolute; left: 0; color: var(--green-dark); }
-.hatha-intro-aside { display: grid; gap: 24px; padding-top: 0; }
-.hatha-intro-aside img { width: 100%; max-height: 330px; object-fit: cover; border-radius: 3px; }
-.hatha-action { min-height: 46px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid transparent; border-radius: 2px; padding: 10px 20px; font-size: .86rem; font-weight: 700; text-align: center; cursor: pointer; }
-.hatha-action-primary { color: #263d38; background: #b4e1ba; }
-.hatha-action-primary:hover { background: #9ed1a6; }
-.hatha-action-light { width: 180px; color: #263d38; background: #f1f3f1; border: 1px solid #a5aca8; }
-.hatha-action-outline { width: 180px; color: #263d38; background: var(--white); border: 1px solid #7d8984; }
+.hatha-intro-copy h1 { max-width: none; margin: 0 0 22px; font-size: clamp(2.8rem, 5vw, 4.5rem); font-weight: 500; letter-spacing: -.065em; line-height: 1.08; }
+.hatha-intro-copy > p:not(.eyebrow) { max-width: 640px; margin-bottom: 16px; color: var(--muted); font-size: .98rem; }
+.hatha-benefits { margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 16px; list-style: none; color: var(--ink); font-size: .86rem; }
+.hatha-benefits li { position: relative; padding-left: 19px; }
+.hatha-benefits li::before { position: absolute; top: .58em; left: 0; width: 7px; height: 7px; border-radius: 50%; background: var(--green); content: ""; }
+.hatha-intro-aside { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-content: start; }
+.hatha-intro-aside img { width: 100%; max-height: 430px; grid-column: 1 / -1; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 9px; }
+.hatha-action { min-height: 46px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid transparent; border-radius: 4px; padding: 10px 18px; font: inherit; font-size: .86rem; font-weight: 700; text-align: center; cursor: pointer; transition: background .2s ease, border-color .2s ease, color .2s ease; }
+.hatha-action-primary { color: var(--white); background: var(--green-dark); }
+.hatha-action-primary:hover { background: var(--ink); }
+.hatha-action-light { color: var(--ink); background: var(--white); border: 1px solid var(--line); }
+.hatha-action-light:hover { border-color: var(--green-dark); color: var(--green-dark); }
+.hatha-action-outline { color: var(--green-dark); background: transparent; border: 1px solid var(--green-dark); }
 .hatha-action-outline:hover { border-color: var(--green-dark); color: var(--green-dark); }
-.hatha-schedule { padding: 70px 0 90px; }
-.hatha-schedule h2 { margin: 0 0 44px; color: #9bd0aa; font-size: clamp(2.2rem, 5vw, 3.5rem); font-weight: 500; letter-spacing: -.04em; text-align: center; }
-.schedule-jump { max-width: 420px; margin: 0 0 54px 14%; display: grid; gap: 18px; }
-.schedule-jump-group { display: grid; }
-.schedule-jump-group span { margin-bottom: 7px; font-weight: 800; letter-spacing: .08em; }
-.schedule-jump-group a { min-height: 44px; width: 100%; margin-bottom: 8px; display: flex; align-items: center; justify-content: center; border: 1px solid #7d8984; border-radius: 2px; padding: 8px 14px; background: var(--white); font-size: .86rem; }
-.schedule-jump-group a:hover { border-color: var(--green-dark); background: var(--mint); }
-.lesson-card { position: relative; max-width: 980px; min-height: 440px; margin: 0 auto 90px; display: grid; grid-template-columns: 44% 56%; align-items: center; }
-.lesson-card-reverse { grid-template-columns: 56% 44%; }
+.hatha-schedule { max-width: var(--content-width); margin: auto; padding: 96px 0 32px; }
+.hatha-schedule h2 { margin: 0 0 14px; color: var(--ink); font-size: clamp(2rem, 4vw, 3rem); font-weight: 600; letter-spacing: -.045em; text-align: center; }
+.schedule-jump { max-width: 900px; margin: 0 auto 62px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.schedule-jump-group { padding: 18px; border: 1px solid var(--line); border-radius: 8px; display: grid; align-content: start; background: #fbfcfa; }
+.schedule-jump-group span { margin-bottom: 10px; color: var(--green-dark); font-size: .76rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.schedule-jump-group a { min-height: 42px; margin-bottom: 7px; border: 1px solid var(--line); border-radius: 5px; padding: 8px 12px; display: flex; align-items: center; background: var(--white); font-size: .82rem; text-align: center; transition: border-color .2s ease, background .2s ease; }
+.schedule-jump-group a:last-child { margin-bottom: 0; }
+.schedule-jump-group a:hover { border-color: var(--green); background: var(--mint); }
+.lesson-card { position: relative; max-width: 980px; min-height: 410px; margin: 0 auto 52px; border: 1px solid var(--line); border-radius: 12px; display: grid; grid-template-columns: 42% 58%; align-items: stretch; background: var(--white); box-shadow: 0 12px 32px rgba(38, 61, 56, .045); }
+.lesson-card-reverse { grid-template-columns: 58% 42%; }
 .lesson-card-reverse .lesson-photo { order: 2; }
 .lesson-card-reverse .lesson-card-content { order: 1; }
-.lesson-photo { position: relative; z-index: 2; height: 390px; overflow: hidden; }
-.lesson-photo img { width: 100%; height: 100%; display: block; object-fit: cover; }
-.lesson-card-content { position: relative; z-index: 1; min-height: 360px; margin-left: -2px; padding: 36px 38px 30px; border: 1px solid #7d8984; border-radius: 7px; background: var(--white); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
-.lesson-card-reverse .lesson-card-content { margin: 0 -2px 0 0; }
-.lesson-card-content h3 { margin: 0 0 2px; color: #9bd0aa; font-family: 'Manrope', sans-serif; font-size: clamp(1.8rem, 3vw, 2.25rem); font-weight: 500; letter-spacing: -.03em; }
-.lesson-subtitle { margin: 0 0 8px; color: #4f8063; font-size: .84rem; }
-.lesson-location { margin: 0 0 18px; color: #64736d; font-size: .82rem; }
-.lesson-series { display: grid; gap: 18px; margin: 24px 0; }
-.lesson-series div { display: grid; grid-template-columns: 134px 1fr; gap: 10px; font-size: .82rem; line-height: 1.65; }
-.lesson-series strong { color: #263d38; }
-.lesson-series span { color: #64736d; }
-.lesson-price { margin: 22px 0 18px; font-size: .86rem; }
+.lesson-photo { position: relative; min-height: 410px; overflow: hidden; }
+.lesson-card:not(.lesson-card-reverse) .lesson-photo { border-radius: 11px 0 0 11px; }
+.lesson-card-reverse .lesson-photo { border-radius: 0 11px 11px 0; }
+.lesson-photo img { width: 100%; height: 100%; position: absolute; inset: 0; display: block; object-fit: cover; }
+.lesson-card-content { align-self: center; min-width: 0; padding: 34px clamp(24px, 3vw, 38px); }
+.lesson-card-content h3 { margin: 0 0 3px; color: var(--ink); font-size: clamp(1.45rem, 2.5vw, 1.9rem); font-weight: 600; letter-spacing: -.045em; }
+.lesson-subtitle { margin: 0 0 6px; color: var(--green-dark); font-size: .88rem; font-weight: 600; }
+.lesson-location { margin: 0 0 18px; color: var(--muted); font-size: .82rem; }
+.lesson-series { margin: 22px 0; padding: 16px; border-radius: 7px; display: grid; gap: 14px; background: #f6f8f4; }
+.lesson-series div { display: grid; grid-template-columns: 116px 1fr; gap: 10px; font-size: .8rem; line-height: 1.7; }
+.lesson-series strong { color: var(--ink); }
+.lesson-series span { color: var(--muted); }
+.lesson-card-content > p:not(.lesson-subtitle, .lesson-location, .lesson-price) { color: var(--muted); font-size: .87rem; }
+.lesson-price { margin: 20px 0 16px; color: var(--ink); font-size: .86rem; font-weight: 600; }
 .lesson-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .lesson-actions .hatha-action { width: 100%; }
-.hatha-register { width: 100%; margin: 30px 0 0; }
-.hatha-register-banner { height: 80px; background: url('assets/ysc.JPG') center 58% / cover no-repeat; }
-.hatha-register-inner { max-width: 820px; margin: auto; padding: 55px 24px 70px; }
-.hatha-register-inner h2 { margin: 0 0 25px; color: #9bd0aa; font-size: clamp(2.3rem, 5vw, 3.2rem); font-weight: 500; }
-.register-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 80px; }
+.hatha-register { width: 100%; margin: 56px 0 0; background: var(--cream); }
+.hatha-register-banner { height: 150px; background: url('assets/hatha1.PNG') center 58% / cover no-repeat; }
+.hatha-register-inner { max-width: 900px; margin: auto; padding: 60px 32px 76px; }
+.hatha-register-inner h2 { margin: 0 0 28px; color: var(--ink); font-size: clamp(2rem, 4vw, 3rem); font-weight: 600; letter-spacing: -.045em; }
+.register-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 64px; }
 .register-form { display: grid; gap: 14px; }
-.register-form label { display: grid; gap: 5px; color: #263d38; font-size: .78rem; }
-.register-form input, .register-form select { width: 100%; min-height: 38px; border: 1px solid #9ca7a2; border-radius: 2px; background: var(--white); color: #263d38; }
+.register-form label { display: grid; gap: 6px; color: var(--ink); font-size: .82rem; font-weight: 600; }
+.register-form input, .register-form select { width: 100%; min-height: 42px; border: 1px solid #d5ddd5; border-radius: 5px; padding: 8px 10px; background: var(--white); color: var(--ink); font: inherit; font-size: .9rem; }
+.register-form input:focus, .register-form select:focus { outline: 2px solid var(--green); outline-offset: 2px; }
 .register-form button { width: 100%; margin-top: 2px; }
-.register-contact { padding-top: 6px; color: #263d38; }
-.register-contact p { max-width: 300px; margin-bottom: 28px; font-size: .86rem; line-height: 1.5; }
-.register-contact a { min-height: 42px; display: flex; align-items: center; gap: 14px; font-size: .82rem; }
-.register-contact a span { width: 24px; color: #263d38; font-size: 1.15rem; }
-.register-note { max-width: 650px; margin: 34px 0 0; color: #263d38; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .86rem; }
+.register-contact { padding-top: 6px; color: var(--ink); }
+.register-contact p { max-width: 300px; margin-bottom: 22px; color: var(--muted); font-size: .92rem; }
+.register-contact a { min-height: 42px; display: flex; align-items: center; gap: 14px; font-size: .86rem; }
+.register-contact a:hover { color: var(--green-dark); }
+.register-contact a span { width: 24px; color: var(--green-dark); font-size: 1.15rem; }
+.register-note { max-width: 650px; margin: 30px 0 0; color: var(--muted); font-size: .86rem; }
 
 .section { width: min(var(--content-width), calc(100% - 64px)); margin: auto; padding: 108px 0; }
 .section-heading { max-width: 620px; margin: 0 auto 48px; text-align: center; }
@@ -220,20 +227,22 @@ h1, h2, h3 { font-family: 'Manrope', sans-serif; }
   .yoga-detail { width: min(100% - 36px, 760px); padding: 36px 0 64px; }
   .back-link { margin-bottom: 38px; }
   .yoga-detail-cta { align-items: flex-start; flex-direction: column; padding: 22px; }
-  .hatha-page { padding: 32px 18px 0; }
-  .hatha-back { margin-bottom: 28px; }
-  .hatha-intro { grid-template-columns: 1fr; gap: 28px; }
+  .hatha-page { padding: 28px 18px 0; }
+  .hatha-back { margin-bottom: 22px; }
+  .hatha-intro { padding: 34px 26px; grid-template-columns: 1fr; gap: 28px; }
+  .hatha-benefits { grid-template-columns: 1fr 1fr; }
   .hatha-intro-aside { grid-template-columns: 1fr 1fr; }
-  .hatha-intro-aside img { grid-column: 1 / -1; max-height: 280px; }
+  .hatha-intro-aside img { grid-column: 1 / -1; max-height: 300px; aspect-ratio: 16 / 9; }
   .hatha-intro-aside .hatha-action { width: 100%; }
-  .hatha-schedule { padding: 58px 0 50px; }
+  .hatha-schedule { padding: 68px 0 24px; }
   .hatha-schedule h2 { margin-bottom: 32px; }
-  .schedule-jump { max-width: none; margin: 0 0 42px; }
+  .schedule-jump { max-width: none; margin: 0 0 42px; grid-template-columns: 1fr; }
   .lesson-card, .lesson-card-reverse { min-height: 0; margin-bottom: 52px; grid-template-columns: 1fr; }
   .lesson-card-reverse .lesson-photo { order: 0; }
   .lesson-card-reverse .lesson-card-content { order: 1; margin: -2px 0 0; }
-  .lesson-photo { height: 300px; }
-  .lesson-card-content { min-height: 0; margin: -2px 0 0; padding: 28px 22px 24px; }
+  .lesson-photo { height: 300px; min-height: 300px; }
+  .lesson-card:not(.lesson-card-reverse) .lesson-photo, .lesson-card-reverse .lesson-photo { border-radius: 11px 11px 0 0; }
+  .lesson-card-content { min-height: 0; padding: 28px 22px 24px; }
   .lesson-card-content h3 { font-size: 1.75rem; }
   .lesson-series div { grid-template-columns: 112px 1fr; }
   .lesson-actions { gap: 10px; }
@@ -254,6 +263,10 @@ h1, h2, h3 { font-family: 'Manrope', sans-serif; }
   .day-card ul { min-height: auto; }
   .discover-grid { grid-template-columns: 1fr; }
   .discover-card { min-height: 126px; }
+  .hatha-intro { padding: 28px 20px; }
+  .hatha-benefits { grid-template-columns: 1fr; }
+  .lesson-series div { grid-template-columns: 1fr; gap: 2px; }
+  .lesson-actions { grid-template-columns: 1fr; }
   .footer-inner { grid-template-columns: 1fr 1fr; }
   .footer-bottom { flex-direction: column; gap: 4px; }
 }
